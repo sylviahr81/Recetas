@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El recetario de mamá</title>
+  <meta name="description" content="Las recetas de la familia, transcritas del cuaderno de mamá.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Lora:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a href="#" class="brand" aria-label="Inicio">
+        <span class="brand-script">El recetario</span>
+        <span class="brand-sub">de mamá</span>
+      </a>
+      <div class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input id="buscar" type="search" placeholder="Buscar receta o ingrediente…" autocomplete="off" aria-label="Buscar receta o ingrediente">
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="menu" aria-label="Categorías">
+      <h2 class="menu-title">Categorías</h2>
+      <ul id="categorias"></ul>
+    </nav>
+
+    <main id="vista"></main>
+  </div>
+
+  <footer class="pie">
+    Transcrito con cariño del cuaderno de recetas de mamá.
+  </footer>
+
+  <script src="recetas.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
