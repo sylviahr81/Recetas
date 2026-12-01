@@ -1280,4 +1280,21 @@ const RECETAS = [
     ],
     nota: "Receta original en inglés: \"Janet's Rich Banana Bread\". El azúcar decía 3/4 de taza y está corregido a mano a 1 taza.",
   },
+  {
+    titulo: "Aderezo de maracuyá",
+    categorias: ["Bocas y entradas"],
+    ingredientes: [
+      "1 taza de pulpa de maracuyá",
+      "3 cucharadas de miel de abeja",
+      "2 a 3 cucharadas de vinagre de vino blanco",
+      "1/2 taza de aceite de oliva extra virgen",
+      "Sal y pimienta blanca recién molida, al gusto",
+    ],
+    pasos: [
+      "Poner todos los ingredientes en la licuadora.",
+      "Licuar hasta que quede suave y bien integrado. Probar y ajustar la sal y la pimienta.",
+      "Usar de inmediato o guardar en la refrigeradora en un frasco con tapa hasta por 1 semana.",
+    ],
+    nota: "Pulpa: se puede usar pulpa congelada (descongelada) o maracuyá fresco. Si es fresco, calentar un poco la pulpa para que se suelte, colarla para quitar las semillas y, si se quiere, agregar como una cucharada de semillas a la licuadora. Receta adaptada de Olivia's Cuisine (Passion Fruit Vinaigrette), con 3 cucharadas de miel en vez de 2.",
+  },
 ];
