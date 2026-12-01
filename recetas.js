@@ -9,6 +9,7 @@ const CATEGORIAS = [
   "Carnes",
   "Pastas",
   "Con yuca, papa o atún",
+  "Pescados y mariscos",
 ];
 
 const RECETAS = [
@@ -120,7 +121,7 @@ const RECETAS = [
   },
   {
     titulo: "Pastel de atún",
-    categorias: ["Con yuca, papa o atún", "Bocas y entradas"],
+    categorias: ["Con yuca, papa o atún", "Bocas y entradas", "Pescados y mariscos"],
     ingredientes: [
       {
         seccion: "Pasta para pastel",
@@ -172,7 +173,7 @@ const RECETAS = [
   },
   {
     titulo: "Arrollado de papas y atún",
-    categorias: ["Con yuca, papa o atún"],
+    categorias: ["Con yuca, papa o atún", "Pescados y mariscos"],
     ingredientes: [
       "1 lata de atún",
       "8 papas grandes",
@@ -926,7 +927,7 @@ const RECETAS = [
   },
   {
     titulo: "Pescado al vapor con verduras",
-    categorias: ["Carnes"],
+    categorias: ["Pescados y mariscos"],
     ingredientes: [
       "4 filetes de pescado",
       "Hierbas aromáticas (perejil, eneldo)",
@@ -1096,7 +1097,7 @@ const RECETAS = [
   },
   {
     titulo: "Chop suey",
-    categorias: ["Pastas", "Carnes"],
+    categorias: ["Pastas", "Carnes", "Pescados y mariscos"],
     porciones: "5 personas",
     ingredientes: [
       "1 kilo de pollo sudado con olores y partido en trocitos",
