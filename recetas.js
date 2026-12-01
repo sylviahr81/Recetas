@@ -1351,4 +1351,27 @@ const RECETAS = [
     ],
     nota: "Receta de OncoNut, con un scoop de proteína agregado.",
   },
+  {
+    titulo: "Spaghetti al pesto con espinacas y hongos",
+    categorias: ["Pastas"],
+    porciones: "2 porciones",
+    ingredientes: [
+      "1 cucharada de aceite de canola",
+      "5 oz de espinaca (140 g)",
+      "2 tazas de hongos en rodajas (150 g)",
+      "1 cucharadita de sal",
+      "1 cucharadita de pimienta",
+      "1 taza de pesto (225 g)",
+      "1/2 taza de queso parmesano (110 g)",
+      "1/2 libra de spaghetti cocinado (225 g)",
+    ],
+    pasos: [
+      "Calentar una olla a fuego medio-alto y agregar el aceite.",
+      "Cocinar la espinaca hasta que se marchite.",
+      "Agregar los hongos, la sal y la pimienta, y cocinar hasta que se evapore casi toda el agua.",
+      "Agregar el pesto y el parmesano.",
+      "Agregar el spaghetti y revolver hasta que quede bien cubierto con la salsa.",
+    ],
+    nota: "Receta original en inglés: \"Spinach Mushroom Pesto Spaghetti\", de Tasty.",
+  },
 ];
