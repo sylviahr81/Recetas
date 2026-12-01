@@ -10,6 +10,9 @@ const CATEGORIAS = [
   "Pastas",
   "Con yuca y papa",
   "Pescados y mariscos",
+  "Sopas",
+  "Bebidas",
+  "Vegetarianas",
 ];
 
 const RECETAS = [
@@ -916,7 +919,7 @@ const RECETAS = [
   },
   {
     titulo: "Coctail de frutas",
-    categorias: ["Postres y dulces"],
+    categorias: ["Bebidas"],
     ingredientes: [
       "1 caja de rompope",
       "1 caja de jugo mixto de frutas",
@@ -1317,7 +1320,7 @@ const RECETAS = [
   },
   {
     titulo: "Chiliguaro",
-    categorias: ["Bocas y entradas"],
+    categorias: ["Bebidas"],
     ingredientes: [
       "1 taza de Cacique",
       "1/2 taza de jugo de limón",
@@ -1353,7 +1356,7 @@ const RECETAS = [
   },
   {
     titulo: "Spaghetti al pesto con espinacas y hongos",
-    categorias: ["Pastas"],
+    categorias: ["Pastas", "Vegetarianas"],
     porciones: "2 porciones",
     ingredientes: [
       "1 cucharada de aceite de canola",
@@ -1376,7 +1379,7 @@ const RECETAS = [
   },
   {
     titulo: "Rollitos de berenjena con queso",
-    categorias: ["Bocas y entradas"],
+    categorias: ["Vegetarianas"],
     porciones: "13 porciones",
     ingredientes: [
       "2 berenjenas",
@@ -1428,7 +1431,7 @@ const RECETAS = [
     categorias: ["Postres y dulces"],
     ingredientes: [
       "1/2 taza de avena",
-      "2/3 de agua",
+      "2/3 de taza de agua",
       "1 scoop de proteína (de vainilla; si es de chocolate, no agregar cacao)",
       "2 cucharadas de cacao",
       "Sal",
@@ -1468,7 +1471,7 @@ const RECETAS = [
   },
   {
     titulo: "Sopa de ayote alta en proteína",
-    categorias: ["Bocas y entradas"],
+    categorias: ["Sopas"],
     ingredientes: [
       {
         seccion: "Sopa",
