@@ -1301,7 +1301,7 @@ const RECETAS = [
     titulo: "Aderezo de mostaza y miel",
     categorias: ["Bocas y entradas"],
     ingredientes: [
-      "1/4 taza de mostaza en grano (o mostaza Dijon)",
+      "1/4 taza de mostaza Dijon",
       "1/4 taza de vinagre de manzana",
       "2/3 taza de aceite de oliva (u otro aceite)",
       "3 cucharadas de miel de abeja",
