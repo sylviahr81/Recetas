@@ -1297,4 +1297,22 @@ const RECETAS = [
     ],
     nota: "Pulpa: se puede usar pulpa congelada (descongelada) o maracuyá fresco. Si es fresco, calentar un poco la pulpa para que se suelte, colarla para quitar las semillas y, si se quiere, agregar como una cucharada de semillas a la licuadora. Receta adaptada de Olivia's Cuisine (Passion Fruit Vinaigrette), con 3 cucharadas de miel en vez de 2.",
   },
+  {
+    titulo: "Aderezo de mostaza y miel",
+    categorias: ["Bocas y entradas"],
+    ingredientes: [
+      "1/4 taza de mostaza en grano (o mostaza Dijon)",
+      "1/4 taza de vinagre de manzana",
+      "2/3 taza de aceite de oliva (u otro aceite)",
+      "3 cucharadas de miel de abeja",
+      "1/8 cucharadita de sal (o al gusto)",
+      "1/8 cucharadita de pimienta negra molida (o al gusto)",
+    ],
+    pasos: [
+      "Poner todos los ingredientes en un frasco con tapa.",
+      "Tapar y agitar fuerte por unos 30 segundos, hasta que esté bien integrado.",
+      "Probar, ajustar la sal y la pimienta, y servir sobre la ensalada.",
+    ],
+    nota: "Se guarda en la refrigeradora hasta por 1 semana; se separa al reposar, así que hay que agitarlo antes de servir. Receta adaptada de A Dash of Megnut (5-Minute Honey Mustard Vinaigrette), sin chalote ni ajo.",
+  },
 ];
