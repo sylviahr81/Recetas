@@ -1333,4 +1333,22 @@ const RECETAS = [
       "Enfriar durante 1 hora y servir en vasos de shot.",
     ],
   },
+  {
+    titulo: "Pancakes de proteína",
+    categorias: ["Queques y panes"],
+    ingredientes: [
+      "1 huevo",
+      "1/3 taza de avena integral",
+      "1 cucharadita de vainilla",
+      "1/4 taza de leche de almendras",
+      "1 cucharada de canela",
+      "1 banano",
+      "1 scoop de proteína",
+    ],
+    pasos: [
+      "Licuar todos los ingredientes.",
+      "Hacer los pancakes con la mezcla.",
+    ],
+    nota: "Receta de OncoNut, con un scoop de proteína agregado.",
+  },
 ];
