@@ -1315,4 +1315,22 @@ const RECETAS = [
     ],
     nota: "Se guarda en la refrigeradora hasta por 1 semana; se separa al reposar, así que hay que agitarlo antes de servir. Receta adaptada de A Dash of Megnut (5-Minute Honey Mustard Vinaigrette), sin chalote ni ajo.",
   },
+  {
+    titulo: "Chiliguaro",
+    categorias: ["Bocas y entradas"],
+    ingredientes: [
+      "1 taza de Cacique",
+      "1/2 taza de jugo de limón",
+      "2 tazas de jugo de tomate (con chile o sin chile)",
+      "1/2 cucharadita de Tabasco",
+      "1/2 cucharadita de salsa Lizano",
+      "Sal y pimienta al gusto",
+    ],
+    pasos: [
+      "Colocar en la licuadora el jugo de tomate y el Cacique.",
+      "Luego agregar el Tabasco, la salsa Lizano y la pimienta.",
+      "Exprimir el jugo de limón y agregarlo. Finalmente, la sal, y licuar.",
+      "Enfriar durante 1 hora y servir en vasos de shot.",
+    ],
+  },
 ];
