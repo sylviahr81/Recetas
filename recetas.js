@@ -8,7 +8,7 @@ const CATEGORIAS = [
   "Bocas y entradas",
   "Carnes",
   "Pastas",
-  "Con yuca, papa o atún",
+  "Con yuca y papa",
   "Pescados y mariscos",
 ];
 
@@ -121,7 +121,7 @@ const RECETAS = [
   },
   {
     titulo: "Pastel de atún",
-    categorias: ["Con yuca, papa o atún", "Bocas y entradas", "Pescados y mariscos"],
+    categorias: ["Pescados y mariscos"],
     ingredientes: [
       {
         seccion: "Pasta para pastel",
@@ -173,7 +173,7 @@ const RECETAS = [
   },
   {
     titulo: "Arrollado de papas y atún",
-    categorias: ["Con yuca, papa o atún", "Pescados y mariscos"],
+    categorias: ["Pescados y mariscos"],
     ingredientes: [
       "1 lata de atún",
       "8 papas grandes",
@@ -193,7 +193,7 @@ const RECETAS = [
   },
   {
     titulo: "Pastel de yuca dulce",
-    categorias: ["Con yuca, papa o atún", "Postres y dulces"],
+    categorias: ["Con yuca y papa", "Postres y dulces"],
     ingredientes: [
       "1 libra de yuca",
       "1/4 de barra de mantequilla",
@@ -213,7 +213,7 @@ const RECETAS = [
   },
   {
     titulo: "Empanadas de papa",
-    categorias: ["Bocas y entradas", "Con yuca, papa o atún"],
+    categorias: ["Bocas y entradas", "Con yuca y papa"],
     ingredientes: [
       {
         seccion: "Relleno",
@@ -518,7 +518,7 @@ const RECETAS = [
   },
   {
     titulo: "Pasteles de yuca",
-    categorias: ["Con yuca, papa o atún", "Bocas y entradas"],
+    categorias: ["Con yuca y papa", "Bocas y entradas"],
     ingredientes: [
       "1 lata de petit pois",
       "1 libra de yuca cocida con sal",
@@ -744,7 +744,7 @@ const RECETAS = [
   },
   {
     titulo: "Pastel de yuca con carne",
-    categorias: ["Con yuca, papa o atún", "Carnes"],
+    categorias: ["Con yuca y papa", "Carnes"],
     ingredientes: [
       "2 kilos de yuca",
       "1 1/2 barra de mantequilla",
@@ -1079,7 +1079,7 @@ const RECETAS = [
   },
   {
     titulo: "Pastel de pollo y papa",
-    categorias: ["Con yuca, papa o atún", "Carnes"],
+    categorias: ["Con yuca y papa", "Carnes"],
     ingredientes: [
       "1 pechuga de pollo congelada y rallada",
       "2 papas medianas ralladas y escurridas",
