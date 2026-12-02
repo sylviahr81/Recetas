@@ -1509,4 +1509,26 @@ const RECETAS = [
     ],
     nota: "Receta original en inglés: \"High-Protein Butternut Squash Soup\", de @shredhappens. Los ingredientes dicen 1 cucharada de aceite, pero los pasos usan 1 para los vegetales y otra para el ajo.",
   },
+  {
+    titulo: "Pancakes de queso cottage",
+    categorias: ["Queques y panes"],
+    ingredientes: [
+      "1 taza de avena tradicional (old-fashioned oats)",
+      "1 taza de queso cottage (4% o 2% de grasa)",
+      "1 cucharadita de extracto de vainilla",
+      "4 huevos grandes",
+      "1 cucharadita de polvo de hornear",
+      "1/2 cucharadita de canela molida",
+      "1/4 cucharadita de sal",
+    ],
+    pasos: [
+      "Poner la avena en la licuadora o procesador.",
+      "Pulsar 4 veces.",
+      "Agregar el resto de los ingredientes y licuar hasta que se integren.",
+      "Calentar una sartén grande a fuego medio-bajo y engrasarla con spray antiadherente.",
+      "Poner porciones de 2 cucharadas en la sartén y cocinar hasta que los bordes se vean secos y empiecen a reventar las burbujas.",
+      "Darles vuelta y cocinar unos 2 minutos más.",
+    ],
+    nota: "Pancakes livianos y esponjosos con sabor a tostada francesa. Receta original en inglés: \"Cottage Cheese Pancakes\", de I Heart Eating.",
+  },
 ];
