@@ -1531,4 +1531,24 @@ const RECETAS = [
     ],
     nota: "Pancakes livianos y esponjosos con sabor a tostada francesa. Receta original en inglés: \"Cottage Cheese Pancakes\", de I Heart Eating.",
   },
+  {
+    titulo: "Salsa tzatziki",
+    categorias: ["Bocas y entradas"],
+    porciones: "6 porciones",
+    ingredientes: [
+      "1 pepino grande",
+      "1 a 2 cucharaditas de sal kosher (empezar con 1 y agregar al gusto)",
+      "2 tazas de yogurt griego natural",
+      "2 cucharadas de jugo de limón",
+      "2 dientes de ajo picados",
+      "1 cucharada de eneldo fresco picado",
+    ],
+    pasos: [
+      "Cortar las puntas del pepino, partirlo a lo largo y sacarle las semillas. Rallarlo y mezclarlo con la sal en un tazón.",
+      "Ponerlo en un colador al menos 15 minutos. Exprimir todo el líquido que se pueda y botarlo; debe quedar como 1 taza de pepino rallado.",
+      "En un tazón grande mezclar el pepino escurrido con el yogurt, el jugo de limón, el ajo y el eneldo.",
+      "Probar y ajustar con más sal, limón o eneldo si hace falta.",
+    ],
+    nota: "Si queda muy ácida, más sal; muy salada, más limón; sin sabor, más ajo o eneldo. Es mejor comerla de inmediato o en los primeros días (revolver antes de servir); no se recomienda congelarla. Receta original en inglés: \"Tzatziki Sauce\", de Self Proclaimed Foodie.",
+  },
 ];
